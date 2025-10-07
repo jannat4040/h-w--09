@@ -1,0 +1,29 @@
+@media(max-width: 768px) {
+    .container{
+    width: 100%;
+    }
+    #nav{
+        padding: 20px;
+    }
+    #nav .menu{
+        display: none;
+    }
+    #nav .authentication{
+        display: none;
+    }
+    #nav .mobile-menu{
+    display: block;
+}
+#bannar.contains{
+    width: 60%;
+}
+#bannar.image{
+    width: 100%;
+}
+#bannar{
+    padding: 40px 20px;
+}
+#bannar h2{
+    font-size: 35px;
+    text-align: center;
+}
